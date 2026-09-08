@@ -191,10 +191,17 @@ def main():
         render_missing_model_instructions()
         st.stop()
 
-    tab_draw, tab_upload = st.tabs(["Draw a digit", "Upload an image"])
-    with tab_draw:
-        draw_tab(model)
-    with tab_upload:
+    DRAW_TAB_ENABLED = False  # temporarily disabled: streamlit-drawable-canvas is
+    # incompatible with current Streamlit versions on Streamlit Cloud (unmaintained package)
+
+    if DRAW_TAB_ENABLED:
+        tab_draw, tab_upload = st.tabs(["Draw a digit", "Upload an image"])
+        with tab_draw:
+            draw_tab(model)
+        with tab_upload:
+            upload_tab(model)
+    else:
+        st.info("Drawing canvas is temporarily unavailable — please upload an image instead.")
         upload_tab(model)
 
     with st.expander("About this project"):
