@@ -1,0 +1,6 @@
+Handwritten Digit Recognizer - Training Summary
+==================================================
+Test Accuracy: 99.23%
+Test Loss:     0.0228
+Epochs run:    7
+Training time: 441.6 seconds
