@@ -1,6 +1,9 @@
 # Handwritten Digit Recognizer
 
 A complete, runnable machine learning application that recognizes handwritten digits (0-9) using a Convolutional Neural Network (CNN) trained on the MNIST dataset, served through an interactive Streamlit web app.
+## 🚀 Live Demo
+
+👉 [Open the Live App](https://handwritten-digit-recognizer-snigdha.streamlit.app/)
 
 ## 1. Project Overview
 
